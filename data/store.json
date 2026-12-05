@@ -49,6 +49,14 @@
       "approximate": false,
       "source": "public",
       "evidence": "visible header: 3,808 followers"
+    },
+    {
+      "account": "juanofabiani",
+      "at": "2026-12-05T04:44:40.162Z",
+      "value": 12700,
+      "approximate": true,
+      "source": "public",
+      "evidence": "visible header: 12.7K followers"
     }
   ],
   "attempts": [
@@ -1369,6 +1377,36 @@
     {
       "account": "leperejose",
       "at": "2026-12-04T11:41:17.903Z",
+      "status": "error",
+      "message": "Error: HTTP 429"
+    },
+    {
+      "account": "juanofabiani",
+      "at": "2026-12-05T04:44:40.162Z",
+      "status": "ok",
+      "message": "12700 (aproximado; no clasificable)"
+    },
+    {
+      "account": "mariano.cascallares",
+      "at": "2026-12-05T04:44:40.343Z",
+      "status": "error",
+      "message": "Error: HTTP 429"
+    },
+    {
+      "account": "paulaeichel",
+      "at": "2026-12-05T04:44:40.544Z",
+      "status": "error",
+      "message": "Error: HTTP 429"
+    },
+    {
+      "account": "nicolas.jawtuschenko",
+      "at": "2026-12-05T04:44:40.735Z",
+      "status": "error",
+      "message": "Error: HTTP 429"
+    },
+    {
+      "account": "leperejose",
+      "at": "2026-12-05T04:44:40.910Z",
       "status": "error",
       "message": "Error: HTTP 429"
     }
