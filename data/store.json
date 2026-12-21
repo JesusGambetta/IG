@@ -1859,6 +1859,36 @@
       "at": "2026-12-20T02:24:01.819Z",
       "status": "error",
       "message": "Error: Acceso restringido o inicio de sesión requerido"
+    },
+    {
+      "account": "juanofabiani",
+      "at": "2026-12-21T02:41:12.803Z",
+      "status": "error",
+      "message": "Error: Acceso restringido o inicio de sesión requerido"
+    },
+    {
+      "account": "mariano.cascallares",
+      "at": "2026-12-21T02:41:13.851Z",
+      "status": "error",
+      "message": "Error: Acceso restringido o inicio de sesión requerido"
+    },
+    {
+      "account": "paulaeichel",
+      "at": "2026-12-21T02:41:14.952Z",
+      "status": "error",
+      "message": "Error: Acceso restringido o inicio de sesión requerido"
+    },
+    {
+      "account": "nicolas.jawtuschenko",
+      "at": "2026-12-21T02:41:16.015Z",
+      "status": "error",
+      "message": "Error: Acceso restringido o inicio de sesión requerido"
+    },
+    {
+      "account": "leperejose",
+      "at": "2026-12-21T02:41:17.123Z",
+      "status": "error",
+      "message": "Error: Acceso restringido o inicio de sesión requerido"
     }
   ],
   "weeks": [
@@ -2070,6 +2100,35 @@
       "start": "2026-12-07T03:00:00.000Z",
       "close": "2026-12-14T00:00:00.000Z",
       "publishedAt": "2026-12-14T01:58:37.747Z",
+      "entries": [],
+      "excluded": [
+        {
+          "account": "juanofabiani",
+          "reason": "Sin base exacta dentro de las 36 h previas al inicio"
+        },
+        {
+          "account": "mariano.cascallares",
+          "reason": "Sin base exacta dentro de las 36 h previas al inicio"
+        },
+        {
+          "account": "paulaeichel",
+          "reason": "Sin base exacta dentro de las 36 h previas al inicio"
+        },
+        {
+          "account": "nicolas.jawtuschenko",
+          "reason": "Sin base exacta dentro de las 36 h previas al inicio"
+        },
+        {
+          "account": "leperejose",
+          "reason": "Sin base exacta dentro de las 36 h previas al inicio"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14",
+      "start": "2026-12-14T03:00:00.000Z",
+      "close": "2026-12-21T00:00:00.000Z",
+      "publishedAt": "2026-12-21T02:41:17.478Z",
       "entries": [],
       "excluded": [
         {
